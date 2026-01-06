@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Chapter House",
-  description: "A personal library management app",
+  description: "A personal books management app",
 };
 
 export default function RootLayout({
