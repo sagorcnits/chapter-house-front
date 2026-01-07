@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, Search, ShoppingCart, X } from "lucide-react";
+import { Heart, Menu, Search, ShoppingCart, X } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -17,7 +17,7 @@ export default function Navbar() {
             className="flex items-center gap-2 font-serif text-2xl font-bold text-primary"
           >
             <span className="text-primary">📚</span>
-            BookHub
+            Chapter House
           </Link>
 
           {/* Desktop Navigation */}
@@ -49,9 +49,15 @@ export default function Navbar() {
           </nav>
 
           {/* Right Actions */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 *:cursor-pointer">
             <button className="hidden md:flex items-center justify-center w-10 h-10 rounded-lg hover:bg-secondary transition">
               <Search className="w-5 h-5" />
+            </button>
+            <button className="relative flex items-center justify-center w-10 h-10 rounded-lg hover:bg-secondary transition">
+              <Heart className="w-5 h-5" />
+              <span className="absolute -top-1 -right-1 w-5 h-5 bg-accent text-accent-foreground text-xs rounded-full flex items-center justify-center">
+                0
+              </span>
             </button>
             <button className="relative flex items-center justify-center w-10 h-10 rounded-lg hover:bg-secondary transition">
               <ShoppingCart className="w-5 h-5" />

@@ -1,12 +1,12 @@
+import imagePath from "@/assets/stack-of-beautiful-books-on-shelf.jpg";
 import { TBook } from "../global";
-
 export const books: TBook[] = [
   {
     id: 1,
     title: "The Midnight Library",
     author: "Matt Haig",
     price: "$18.99",
-    image: "/midnight-library-cover.png",
+    image: imagePath.src,
     rating: 4.8,
     reviews: 2847,
   },
@@ -15,7 +15,7 @@ export const books: TBook[] = [
     title: "Atomic Habits",
     author: "James Clear",
     price: "$16.99",
-    image: "/atomic-habits-cover.png",
+    image: imagePath.src,
     rating: 4.9,
     reviews: 3421,
   },
@@ -24,7 +24,7 @@ export const books: TBook[] = [
     title: "Project Hail Mary",
     author: "Andy Weir",
     price: "$19.99",
-    image: "/project-hail-mary-cover.png",
+    image: imagePath.src,
     rating: 4.7,
     reviews: 2156,
   },
@@ -33,7 +33,7 @@ export const books: TBook[] = [
     title: "Lessons in Chemistry",
     author: "Bonnie Garmus",
     price: "$17.99",
-    image: "/book-cover-lessons-in-chemistry.jpg",
+    image: imagePath.src,
     rating: 4.6,
     reviews: 1945,
   },
